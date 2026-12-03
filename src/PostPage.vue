@@ -16,3 +16,4 @@ onMounted(async () => {
       <Post :title="post.title" :content="post.url" />
     </div>
 </template>
+
